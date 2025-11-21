@@ -1,0 +1,7 @@
+C:\Users\anhki\source\repos\baitapcuoigio\bin\Debug\baitapcuoigio.exe.config
+C:\Users\anhki\source\repos\baitapcuoigio\bin\Debug\baitapcuoigio.exe
+C:\Users\anhki\source\repos\baitapcuoigio\bin\Debug\baitapcuoigio.pdb
+C:\Users\anhki\source\repos\baitapcuoigio\obj\Debug\baitapcuoigio.csproj.AssemblyReference.cache
+C:\Users\anhki\source\repos\baitapcuoigio\obj\Debug\baitapcuoigio.csproj.CoreCompileInputs.cache
+C:\Users\anhki\source\repos\baitapcuoigio\obj\Debug\baitapcuoigio.exe
+C:\Users\anhki\source\repos\baitapcuoigio\obj\Debug\baitapcuoigio.pdb
